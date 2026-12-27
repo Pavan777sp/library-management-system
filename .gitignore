@@ -1,0 +1,14 @@
+# Maven build files
+backend/target/
+# Node modules
+frontend/node_modules/
+frontend/dist/
+# Environment variables
+.env
+.env.*
+!.env.example
+# IDE files
+.idea/
+.vscode/
+# Logs
+*.log
